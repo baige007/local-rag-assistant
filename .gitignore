@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 运行生成的向量库（可重新 ingest 得到）
+local-kb-assistant/data/
+
+# 本地工具与配置（含敏感信息，绝不提交）
+.workbuddy/
+.vscode/
+*.log
+
+# 系统
+Thumbs.db
+desktop.ini

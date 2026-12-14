@@ -1,0 +1,5 @@
+# 本项目使用 Python 标准库（urllib / json / math），无需任何第三方依赖。
+# 直接运行即可：python selftest.py && python ingest.py && python ask.py
+#
+# 仅 Web 界面（app.py）需要额外安装：
+#   pip install streamlit
